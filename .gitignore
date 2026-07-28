@@ -1,0 +1,19 @@
+# ============================================================
+# TrafficGuard-BI — root .gitignore
+# back-end/ and front-end/ each have their own, more specific .gitignore;
+# this one only needs to catch OS/editor cruft and reiterate the one rule
+# that must never be violated project-wide: no secrets in git.
+# ============================================================
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets — belt and suspenders on top of back-end/.gitignore
+.env
+*.env
+!.env.example

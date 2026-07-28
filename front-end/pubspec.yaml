@@ -1,0 +1,97 @@
+name: traffic_guard
+description: AI-powered traffic monitoring and road safety management platform.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8 
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Routing
+  go_router: ^13.2.0
+
+  # Networking
+  dio: ^5.4.3+1
+  pretty_dio_logger: ^1.3.1
+
+  # Secure Storage
+  flutter_secure_storage: ^9.2.2
+
+  # Code Generation Support
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Maps
+  google_maps_flutter: ^2.6.1
+
+  # Charts
+  fl_chart: ^0.67.0
+
+  # Image Handling
+  cached_network_image: ^3.3.1
+
+  # File / Video Upload
+  file_picker: ^8.1.2
+  image_picker: ^1.1.2
+
+  # Localization
+  intl: ^0.20.2
+
+  # UI Helpers
+  shimmer: ^3.0.0
+  lottie: ^3.1.0
+  flutter_svg: ^2.0.10+1
+  gap: ^3.0.1
+  percent_indicator: ^4.2.3
+
+  # Functional / Utils
+  logger: ^2.3.0
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+  build_runner: ^2.4.11
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+
+  riverpod_generator: 2.6.4
+  
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/fonts/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
